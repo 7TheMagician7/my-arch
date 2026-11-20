@@ -272,5 +272,7 @@
   "greeterPamExternallyManaged": true,
   "greeterAutoLogin": true,
   "dashOptions": {},
-  "clockFormat": "24h"
+  "clockFormat": "24h",
+  "osdIdleInhibitorEnabled": true,
+  "osdBrightnessEnabled": true
 }
