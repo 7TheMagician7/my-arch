@@ -7,12 +7,6 @@ input {
 	}
 }
 
-environment {
-  GTK_IM_MODULE "simple"
-  QT_IM_MODULE "simple"
-  XMODIFIERS "@im=null"
-}
-
 window-rule {
 	match app-id="firefox"
 	open-maximized true
@@ -29,23 +23,7 @@ window-rule {
 }
 
 window-rule {
-  match app-id="org.gnome.Nautilus"
-  open-floating false
-  open-maximized true
-}
-
-window-rule {
-	match app-id="com.mitchellh.ghostty"
-	open-maximized true
-}
-
-window-rule {
   match app-id="Spotify"
-  open-maximized true
-}
-
-window-rule {
-  match app-id="com.microsoft.VSCode"
   open-maximized true
 }
 
